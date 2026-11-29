@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_fenrir",
+  "last_voice": "bm_lewis",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -294,6 +294,27 @@
       "seconds": 368.568,
       "cover": "covers/20261129-035254-a-free-pine-stand-simulator.jpg",
       "zotero_key": "674RFU2R"
+    },
+    {
+      "id": "20261129-035617-uneven-sized-forestry-in-finland",
+      "title": "Uneven-Sized Forestry in Finland",
+      "feed_title": "Pukkala et al. 2010 Optimal Uneven-Sized Pine and Spruce Management in Finland. Forestry (Lond)",
+      "blurb": "Simulation of uneven-sized Scots pine and Norway spruce stands in Finland to find the most profitable steady-state structure. Cutting all log-sized trees each cycle and keeping small trees usually maximized profit, often beating even-aged management.",
+      "citation": {
+        "title": "Optimizing the structure and management of uneven-sized stands of Finland",
+        "first_author": "Pukkala et al.",
+        "journal": "Forestry: An International Journal of Forest Research",
+        "year": 2010,
+        "doi": "https://doi.org/10.1093/forestry/cpp037"
+      },
+      "tag": "Forest Management",
+      "voice": "bm_lewis",
+      "pubdate": "2026-11-29T03:56:17+00:00",
+      "mp3": "episodes/20261129-035617-uneven-sized-forestry-in-finland.mp3",
+      "bytes": 2590508,
+      "seconds": 431.712,
+      "cover": "covers/20261129-035617-uneven-sized-forestry-in-finland.jpg",
+      "zotero_key": "RBSZERBN"
     }
   ],
   "queue": [
@@ -316,7 +337,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "bm_lewis",
     "am_michael",
     "bm_fable",
     "am_liam",
