@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_adam",
+  "last_voice": "af_bella",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -168,6 +168,27 @@
       "seconds": 422.136,
       "cover": "covers/20261123-214026-longleaf-pine-on-delmarva.jpg",
       "zotero_key": "DTBYVWMG"
+    },
+    {
+      "id": "20261129-033319-maple-regeneration-after-thinning",
+      "title": "Maple Regeneration After Thinning",
+      "feed_title": "Guillemette et al. 2027 Sugar Maple Regeneration a Decade After Thinning. Forest Ecology and Management",
+      "blurb": "Tests how thinning a sugar maple stand in southern Quebec, as a first step toward uneven-aged structure, affected understory light and regeneration. Light rose briefly, but after a decade regeneration stocking did not differ among treatments.",
+      "citation": {
+        "title": "Effects of treatment methods for converting a sugar maple stand into an uneven-aged structure—regeneration component after 10 years",
+        "first_author": "Guillemette et al.",
+        "journal": "Forest Ecology and Management",
+        "year": 2027,
+        "doi": "https://doi.org/10.1016/j.foreco.2026.124434"
+      },
+      "tag": "Forest Structure",
+      "voice": "af_bella",
+      "pubdate": "2026-11-29T03:33:19+00:00",
+      "mp3": "episodes/20261129-033319-maple-regeneration-after-thinning.mp3",
+      "bytes": 2641052,
+      "seconds": 440.136,
+      "cover": "covers/20261129-033319-maple-regeneration-after-thinning.jpg",
+      "zotero_key": "3DDVD763"
     }
   ],
   "queue": [
@@ -190,7 +211,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_bella",
     "af_nova",
     "am_puck",
     "af_sarah",
