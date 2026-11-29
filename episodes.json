@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_alloy",
+  "last_voice": "am_fenrir",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -273,6 +273,27 @@
       "seconds": 392.208,
       "cover": "covers/20261129-035004-standing-forests-versus-clearcuts.jpg",
       "zotero_key": "W6S7PBLU"
+    },
+    {
+      "id": "20261129-035254-a-free-pine-stand-simulator",
+      "title": "A Free Pine Stand Simulator",
+      "feed_title": "Alford et al. 2026 A Free Agent-Based Simulator for Pine Stands. Journal of Simulation",
+      "blurb": "Presents PFSt-SIM, a free agent-based simulator of even-aged loblolly and longleaf pine stands. It matched published growth and thinning data fairly well, and relative spacing predicted age at peak basal area in both species.",
+      "citation": {
+        "title": "PFSt-SIM: an agent-based pine forest stand simulator",
+        "first_author": "Alford et al.",
+        "journal": "Journal of Simulation",
+        "year": 2026,
+        "doi": "https://doi.org/10.1080/17477778.2025.2524357"
+      },
+      "tag": "Forest Modeling",
+      "voice": "am_fenrir",
+      "pubdate": "2026-11-29T03:52:54+00:00",
+      "mp3": "episodes/20261129-035254-a-free-pine-stand-simulator.mp3",
+      "bytes": 2211644,
+      "seconds": 368.568,
+      "cover": "covers/20261129-035254-a-free-pine-stand-simulator.jpg",
+      "zotero_key": "674RFU2R"
     }
   ],
   "queue": [
@@ -295,7 +316,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "am_fenrir",
     "bm_lewis",
     "am_michael",
     "bm_fable",
