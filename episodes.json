@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_nova",
+  "last_voice": "am_puck",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -210,6 +210,27 @@
       "seconds": 376.68,
       "cover": "covers/20261129-034114-even-aged-longleaf-sapling-patches.jpg",
       "zotero_key": "HBHJTNXW"
+    },
+    {
+      "id": "20261129-034404-simpler-marking-for-hardwood-stands",
+      "title": "Simpler Marking for Hardwood Stands",
+      "feed_title": "Miller & Smith 1993 Simpler Marking for Uneven-Aged Hardwood Stands. North. J. Appl. For.",
+      "blurb": "A flexible diameter-limit marking rule, with an improvement cut and basal area cap, was tested in six Fernow hardwood stands. After two cuts, stands met most selection goals for tree numbers and earned returns similar to selection.",
+      "citation": {
+        "title": "A Practical Alternative to Single-Tree Selection?",
+        "first_author": "Miller & Smith",
+        "journal": "Northern Journal of Applied Forestry",
+        "year": 1993,
+        "doi": "https://doi.org/10.1093/njaf/10.1.32"
+      },
+      "tag": "Hardwood Silviculture",
+      "voice": "am_puck",
+      "pubdate": "2026-11-29T03:44:04+00:00",
+      "mp3": "episodes/20261129-034404-simpler-marking-for-hardwood-stands.mp3",
+      "bytes": 2158364,
+      "seconds": 359.688,
+      "cover": "covers/20261129-034404-simpler-marking-for-hardwood-stands.jpg",
+      "zotero_key": "WZA3ULHA"
     }
   ],
   "queue": [
@@ -232,7 +253,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "am_puck",
     "af_sarah",
     "af_alloy",
     "am_fenrir",
