@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_puck",
+  "last_voice": "af_sarah",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -231,6 +231,27 @@
       "seconds": 359.688,
       "cover": "covers/20261129-034404-simpler-marking-for-hardwood-stands.jpg",
       "zotero_key": "WZA3ULHA"
+    },
+    {
+      "id": "20261129-034637-who-should-mark-trees",
+      "title": "Who Should Mark Trees",
+      "feed_title": "Spinelli et al. 2016 Who Should Mark Trees, Loggers or Foresters. for sci",
+      "blurb": "Sixty-four loggers, foresters and agronomists marked trees for removal in two Italian stands. Under simple prescriptions the professions performed about the same, but individuals within each group varied widely.",
+      "citation": {
+        "title": "Comparing Tree Selection as Performed by Different Professional Figures",
+        "first_author": "Spinelli et al.",
+        "journal": "Forest Science",
+        "year": 2016,
+        "doi": "https://doi.org/10.5849/forsci.15-062"
+      },
+      "tag": "Silviculture",
+      "voice": "af_sarah",
+      "pubdate": "2026-11-29T03:46:37+00:00",
+      "mp3": "episodes/20261129-034637-who-should-mark-trees.mp3",
+      "bytes": 2496620,
+      "seconds": 416.064,
+      "cover": "covers/20261129-034637-who-should-mark-trees.jpg",
+      "zotero_key": "EHUX7JU3"
     }
   ],
   "queue": [
@@ -253,7 +274,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_sarah",
     "af_alloy",
     "am_fenrir",
     "bm_lewis",
