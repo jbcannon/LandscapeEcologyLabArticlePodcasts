@@ -1,5 +1,5 @@
 {
-  "last_voice": "bm_lewis",
+  "last_voice": "am_michael",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -315,6 +315,27 @@
       "seconds": 431.712,
       "cover": "covers/20261129-035617-uneven-sized-forestry-in-finland.jpg",
       "zotero_key": "RBSZERBN"
+    },
+    {
+      "id": "20261129-035900-expert-habits-in-tree-marking",
+      "title": "Expert Habits in Tree Marking",
+      "feed_title": "Vítková et al. 2016 Expert Habits and Training in Selective Tree Marking. Forest Science",
+      "blurb": "Sixteen people, from novices to experienced managers, marked trees for thinning in an Irish Sitka spruce plantation. Agreement was low in every group; experts kept to familiar low thinning and agreed less after training.",
+      "citation": {
+        "title": "Agreement in Tree Marking: What Is the Uncertainty of Human Tree Selection in Selective Forest Management?",
+        "first_author": "Vítková et al.",
+        "journal": "Forest Science",
+        "year": 2016,
+        "doi": "https://doi.org/10.5849/forsci.15-133"
+      },
+      "tag": "Silviculture",
+      "voice": "am_michael",
+      "pubdate": "2026-11-29T03:59:00+00:00",
+      "mp3": "episodes/20261129-035900-expert-habits-in-tree-marking.mp3",
+      "bytes": 2773388,
+      "seconds": 462.192,
+      "cover": "covers/20261129-035900-expert-habits-in-tree-marking.jpg",
+      "zotero_key": "DSZL7FTR"
     }
   ],
   "queue": [
@@ -337,7 +358,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "am_michael",
     "bm_fable",
     "am_liam",
     "bm_george",
