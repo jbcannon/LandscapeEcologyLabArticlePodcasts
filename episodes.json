@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_bella",
+  "last_voice": "af_nova",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -189,6 +189,27 @@
       "seconds": 440.136,
       "cover": "covers/20261129-033319-maple-regeneration-after-thinning.jpg",
       "zotero_key": "3DDVD763"
+    },
+    {
+      "id": "20261129-034114-even-aged-longleaf-sapling-patches",
+      "title": "Even-Aged Longleaf Sapling Patches",
+      "feed_title": "Goldberg et al. 2025 Even-Aged Longleaf Sapling Patches in Canopy Gaps. Can. J. For. Res.",
+      "blurb": "Tree-ring ages of saplings in canopy gaps of second-growth longleaf pine woodlands at Ichauway, Georgia. Within dense patches, most saplings emerged from the grass stage within about five years, but patch average ages differed by several years.",
+      "citation": {
+        "title": "Age structure of saplings in canopy openings of mature longleaf pine woodlands",
+        "first_author": "Goldberg et al.",
+        "journal": "Canadian Journal of Forest Research",
+        "year": 2025,
+        "doi": "https://doi.org/10.1139/cjfr-2025-0076"
+      },
+      "tag": "Longleaf Regeneration",
+      "voice": "af_nova",
+      "pubdate": "2026-11-29T03:41:14+00:00",
+      "mp3": "episodes/20261129-034114-even-aged-longleaf-sapling-patches.mp3",
+      "bytes": 2260316,
+      "seconds": 376.68,
+      "cover": "covers/20261129-034114-even-aged-longleaf-sapling-patches.jpg",
+      "zotero_key": "HBHJTNXW"
     }
   ],
   "queue": [
@@ -211,7 +232,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_nova",
     "am_puck",
     "af_sarah",
     "af_alloy",
