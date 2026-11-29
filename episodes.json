@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_sarah",
+  "last_voice": "af_alloy",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -252,6 +252,27 @@
       "seconds": 416.064,
       "cover": "covers/20261129-034637-who-should-mark-trees.jpg",
       "zotero_key": "EHUX7JU3"
+    },
+    {
+      "id": "20261129-035004-standing-forests-versus-clearcuts",
+      "title": "Standing Forests Versus Clearcuts",
+      "feed_title": "Pukkala et al. 2011 Standing Forests Versus Clearcuts in Boreal Finland. Can. J. For. Res.",
+      "blurb": "Simulation of Norway spruce and Scots pine stands in central Finland comparing even-aged and uneven-aged management on timber, carbon and bilberries. Uneven-aged management usually gave the highest total value, while the official even-aged recommendation ranked worst.",
+      "citation": {
+        "title": "A multifunctional comparison of even-aged and uneven-aged forest management in a boreal region",
+        "first_author": "Pukkala et al.",
+        "journal": "Canadian Journal of Forest Research",
+        "year": 2011,
+        "doi": "https://doi.org/10.1139/x11-009"
+      },
+      "tag": "Forest Management",
+      "voice": "af_alloy",
+      "pubdate": "2026-11-29T03:50:04+00:00",
+      "mp3": "episodes/20261129-035004-standing-forests-versus-clearcuts.mp3",
+      "bytes": 2353484,
+      "seconds": 392.208,
+      "cover": "covers/20261129-035004-standing-forests-versus-clearcuts.jpg",
+      "zotero_key": "W6S7PBLU"
     }
   ],
   "queue": [
@@ -274,7 +295,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_alloy",
     "am_fenrir",
     "bm_lewis",
     "am_michael",
