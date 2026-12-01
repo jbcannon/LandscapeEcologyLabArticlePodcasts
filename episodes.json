@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_michael",
+  "last_voice": "bm_fable",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -336,6 +336,27 @@
       "seconds": 462.192,
       "cover": "covers/20261129-035900-expert-habits-in-tree-marking.jpg",
       "zotero_key": "DSZL7FTR"
+    },
+    {
+      "id": "20261201-144736-hurricane-damage-in-bahamian-pine",
+      "title": "Hurricane Damage in Bahamian Pine",
+      "feed_title": "McKenzie 2024 Hurricane Dorian Damage to Grand Bahama Pine Forest. Trees, Forests and People",
+      "blurb": "Surveys of Bahamian pine on Grand Bahama after Hurricane Dorian found height was the strongest predictor of damage. Tall, thin trees snapped, older thick trees uprooted, and standing dead pines were mostly in low-lying areas, likely from flooding.",
+      "citation": {
+        "title": "After-effects of Hurricane Dorian on Grand Bahama Pine Forest: Impacts on <i>Pinus caribaea</i> var. <i>bahamensis</i> (Bahamian pine) attributes revealed through in situ study and statistical predictive insights",
+        "first_author": "McKenzie",
+        "journal": "Trees, Forests and People",
+        "year": 2024,
+        "doi": "https://doi.org/10.1016/j.tfp.2024.100615"
+      },
+      "tag": "Disturbance Ecology",
+      "voice": "bm_fable",
+      "pubdate": "2026-12-01T14:47:36+00:00",
+      "mp3": "episodes/20261201-144736-hurricane-damage-in-bahamian-pine.mp3",
+      "bytes": 2188316,
+      "seconds": 364.68,
+      "cover": "covers/20261201-144736-hurricane-damage-in-bahamian-pine.jpg",
+      "zotero_key": "LVRMEW99"
     }
   ],
   "queue": [
@@ -358,7 +379,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "bm_fable",
     "am_liam",
     "bm_george",
     "af_aoede"
