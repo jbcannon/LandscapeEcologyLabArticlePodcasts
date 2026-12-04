@@ -1,5 +1,5 @@
 {
-  "last_voice": "bm_george",
+  "last_voice": "af_aoede",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -399,6 +399,27 @@
       "seconds": 456.24,
       "cover": "covers/20261204-183523-are-reviewers-getting-harder-to-find.jpg",
       "zotero_key": "SLDL7RJG"
+    },
+    {
+      "id": "20261204-183755-why-reviewers-say-no",
+      "title": "Why Reviewers Say No",
+      "feed_title": "Meyerson et al. 2025 Why Peer Reviewers Increasingly Say No. Biol Invasions",
+      "blurb": "Editorial records from the journal Biological Invasions show invitation acceptance falling from over sixty percent to just under forty, with early-career invitees most willing to review and senior invitees least.",
+      "citation": {
+        "title": "Quantifying reviewer declines in scientific publishing: twenty-one years of data from biological invasions 2002–2024",
+        "first_author": "Meyerson et al.",
+        "journal": "Biological Invasions",
+        "year": 2025,
+        "doi": "https://doi.org/10.1007/s10530-025-03679-1"
+      },
+      "tag": "Scientific Publishing",
+      "voice": "af_aoede",
+      "pubdate": "2026-12-04T18:37:55+00:00",
+      "mp3": "episodes/20261204-183755-why-reviewers-say-no.mp3",
+      "bytes": 2718956,
+      "seconds": 453.12,
+      "cover": "covers/20261204-183755-why-reviewers-say-no.jpg",
+      "zotero_key": "8DBV6BKX"
     }
   ],
   "queue": [
@@ -420,7 +441,5 @@
     "en-AU-NatashaNeural",
     "en-GB-SoniaNeural"
   ],
-  "bag": [
-    "af_aoede"
-  ]
+  "bag": []
 }
