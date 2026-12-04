@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_liam",
+  "last_voice": "bm_george",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -378,6 +378,27 @@
       "seconds": 378.552,
       "cover": "covers/20261204-183252-checking-land-change-maps.jpg",
       "zotero_key": "5ECWTAT6"
+    },
+    {
+      "id": "20261204-183523-are-reviewers-getting-harder-to-find",
+      "title": "Are Reviewers Getting Harder to Find",
+      "feed_title": "Fox et al. 2017 Are Reviewers Getting Harder to Find and Is Fatigue to Blame. Res Integr Peer Rev",
+      "blurb": "Invitation records from ecology and evolution journals show reviews per invitation fell substantially at four of six journals over up to thirteen years. Repeat requests from the same journals were likely not the main cause.",
+      "citation": {
+        "title": "Recruitment of reviewers is becoming harder at some journals: a test of the influence of reviewer fatigue at six journals in ecology and evolution",
+        "first_author": "Fox et al.",
+        "journal": "Research Integrity and Peer Review",
+        "year": 2017,
+        "doi": "https://doi.org/10.1186/s41073-017-0027-x"
+      },
+      "tag": "Peer Review",
+      "voice": "bm_george",
+      "pubdate": "2026-12-04T18:35:23+00:00",
+      "mp3": "episodes/20261204-183523-are-reviewers-getting-harder-to-find.mp3",
+      "bytes": 2737676,
+      "seconds": 456.24,
+      "cover": "covers/20261204-183523-are-reviewers-getting-harder-to-find.jpg",
+      "zotero_key": "SLDL7RJG"
     }
   ],
   "queue": [
@@ -400,7 +421,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "bm_george",
     "af_aoede"
   ]
 }
