@@ -1,5 +1,5 @@
 {
-  "last_voice": "bm_fable",
+  "last_voice": "am_liam",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -357,6 +357,27 @@
       "seconds": 364.68,
       "cover": "covers/20261201-144736-hurricane-damage-in-bahamian-pine.jpg",
       "zotero_key": "LVRMEW99"
+    },
+    {
+      "id": "20261204-183252-checking-land-change-maps",
+      "title": "Checking Land Change Maps",
+      "feed_title": "Olofsson et al. 2014 Checking Land Change Maps and Estimating Area. Remote Sensing of Environment",
+      "blurb": "A review and how-to guide for assessing change maps and estimating change area, recommending probability sampling, better reference data and reported uncertainty. A hypothetical Landsat forest change example shows high overall accuracy can hide weaker change-class results.",
+      "citation": {
+        "title": "Good practices for estimating area and assessing accuracy of land change",
+        "first_author": "Olofsson et al.",
+        "journal": "Remote Sensing of Environment",
+        "year": 2014,
+        "doi": "https://doi.org/10.1016/j.rse.2014.02.015"
+      },
+      "tag": "Remote Sensing",
+      "voice": "am_liam",
+      "pubdate": "2026-12-04T18:32:52+00:00",
+      "mp3": "episodes/20261204-183252-checking-land-change-maps.mp3",
+      "bytes": 2271548,
+      "seconds": 378.552,
+      "cover": "covers/20261204-183252-checking-land-change-maps.jpg",
+      "zotero_key": "5ECWTAT6"
     }
   ],
   "queue": [
@@ -379,7 +400,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "am_liam",
     "bm_george",
     "af_aoede"
   ]
