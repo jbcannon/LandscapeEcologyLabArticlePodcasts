@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_liam",
+  "last_voice": "af_alloy",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -441,6 +441,27 @@
       "seconds": 373.248,
       "cover": "covers/20261208-143708-sustaining-shortleaf-pine.jpg",
       "zotero_key": "YXKSFCCK"
+    },
+    {
+      "id": "20261208-144011-a-remnant-shortleaf-pine-community",
+      "title": "A Remnant Shortleaf Pine Community",
+      "feed_title": "Robertson et al. 2026 A Remnant Shortleaf Pine Community in the Red Hills. naar",
+      "blurb": "Comparing plants and soils at 38 Red Hills sites, mostly private quail lands, this study finds shortleaf pine-oak-hickory-bluestem woodlands differ from old-field and longleaf-wiregrass communities. The authors conclude they are a native remnant.",
+      "citation": {
+        "title": "Shortleaf Pine-Oak-Hickory-Bluestem: A Distinct Remnant Plant Community within the Longleaf Pine–Dominated North American Coastal Plain",
+        "first_author": "Robertson et al.",
+        "journal": "Natural Areas Journal",
+        "year": 2026,
+        "doi": "https://doi.org/10.3375/2162-4399-46.4.4"
+      },
+      "tag": "Plant Communities",
+      "voice": "af_alloy",
+      "pubdate": "2026-12-08T14:40:11+00:00",
+      "mp3": "episodes/20261208-144011-a-remnant-shortleaf-pine-community.mp3",
+      "bytes": 2252252,
+      "seconds": 375.336,
+      "cover": "covers/20261208-144011-a-remnant-shortleaf-pine-community.jpg",
+      "zotero_key": "86IJ7LC3"
     }
   ],
   "queue": [
@@ -463,7 +484,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_alloy",
     "am_fenrir",
     "af_sarah",
     "bm_george",
