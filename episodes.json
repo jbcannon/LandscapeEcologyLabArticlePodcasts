@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_heart",
+  "last_voice": "am_michael",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -546,6 +546,27 @@
       "seconds": 411.024,
       "cover": "covers/20261208-145126-wind-loads-on-scanned-trees.jpg",
       "zotero_key": "YZWRKY9M"
+    },
+    {
+      "id": "20261208-145429-laser-scans-predict-surface-fuels",
+      "title": "Laser Scans Predict Surface Fuels",
+      "feed_title": "Loudermilk et al. 2023 Single Laser Scans Predict Surface Fuel Mass and Consumption. Fire",
+      "blurb": "Single terrestrial laser scans in Fort Stewart longleaf pine flatwoods predicted surface fuel mass and consumption, with R squared about 0.7 for the strongest estimates. Models were not tested on independent plots.",
+      "citation": {
+        "title": "Terrestrial Laser Scan Metrics Predict Surface Vegetation Biomass and Consumption in a Frequently Burned Southeastern U.S. Ecosystem",
+        "first_author": "Loudermilk et al.",
+        "journal": "Fire",
+        "year": 2023,
+        "doi": "https://doi.org/10.3390/fire6040151"
+      },
+      "tag": "Remote Sensing",
+      "voice": "am_michael",
+      "pubdate": "2026-12-08T14:54:29+00:00",
+      "mp3": "episodes/20261208-145429-laser-scans-predict-surface-fuels.mp3",
+      "bytes": 2711756,
+      "seconds": 451.92,
+      "cover": "covers/20261208-145429-laser-scans-predict-surface-fuels.jpg",
+      "zotero_key": "PYYBDLY5"
     }
   ],
   "queue": [
@@ -568,7 +589,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "am_michael",
     "am_adam",
     "bf_lily",
     "af_aoede",
