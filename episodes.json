@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_fenrir",
+  "last_voice": "af_sarah",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -483,6 +483,27 @@
       "seconds": 406.704,
       "cover": "covers/20261208-144330-typhoon-risk-from-street-trees.jpg",
       "zotero_key": "M7K8HIJU"
+    },
+    {
+      "id": "20261208-144612-why-wind-topples-forests",
+      "title": "Why Wind Topples Forests",
+      "feed_title": "Gardiner 2021 Why Wind Damages Planted and Managed Forests. Journal of Forest Research",
+      "blurb": "Gardiner's expert review of wind damage, emphasising planted and managed forests, places acclimation, tree size, spacing, sudden openings and rooting at the center of risk. Storm-time damage processes and species and mixture comparisons remain unclear.",
+      "citation": {
+        "title": "Wind damage to forests and trees: a review with an emphasis on planted and managed forests",
+        "first_author": "Gardiner",
+        "journal": "Journal of Forest Research",
+        "year": 2021,
+        "doi": "https://doi.org/10.1080/13416979.2021.1940665"
+      },
+      "tag": "Disturbance Ecology",
+      "voice": "af_sarah",
+      "pubdate": "2026-12-08T14:46:12+00:00",
+      "mp3": "episodes/20261208-144612-why-wind-topples-forests.mp3",
+      "bytes": 2474300,
+      "seconds": 412.344,
+      "cover": "covers/20261208-144612-why-wind-topples-forests.jpg",
+      "zotero_key": "JA8UAKP2"
     }
   ],
   "queue": [
@@ -505,7 +526,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_sarah",
     "bm_george",
     "af_heart",
     "am_michael",
