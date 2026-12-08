@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_michael",
+  "last_voice": "am_adam",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -567,6 +567,27 @@
       "seconds": 451.92,
       "cover": "covers/20261208-145429-laser-scans-predict-surface-fuels.jpg",
       "zotero_key": "PYYBDLY5"
+    },
+    {
+      "id": "20261208-145737-ground-scans-correct-drone-lidar",
+      "title": "Ground Scans Correct Drone Lidar",
+      "feed_title": "Finn et al. 2026 Ground Scans Correct Drone Lidar Trunk Diameter Estimates. Remote Sensing",
+      "blurb": "In southern Australian radiata pine and eucalypt plantations, small ground-scanned plots corrected drone lidar trunk diameters. With ground-scan training, voxel-based imputation came within about two percent of field averages in every stand type; single-tree accuracy remains unknown.",
+      "citation": {
+        "title": "Extracting Value from Fused Aerial and Terrestrial LiDAR Scans",
+        "first_author": "Finn et al.",
+        "journal": "Remote Sensing",
+        "year": 2026,
+        "doi": "https://doi.org/10.3390/rs18162644"
+      },
+      "tag": "Remote Sensing",
+      "voice": "am_adam",
+      "pubdate": "2026-12-08T14:57:37+00:00",
+      "mp3": "episodes/20261208-145737-ground-scans-correct-drone-lidar.mp3",
+      "bytes": 2466812,
+      "seconds": 411.096,
+      "cover": "covers/20261208-145737-ground-scans-correct-drone-lidar.jpg",
+      "zotero_key": "6GTHB6PY"
     }
   ],
   "queue": [
@@ -589,7 +610,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "am_adam",
     "bf_lily",
     "af_aoede",
     "bf_emma",
