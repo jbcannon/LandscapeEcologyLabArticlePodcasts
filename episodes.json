@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_adam",
+  "last_voice": "bf_lily",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -588,6 +588,27 @@
       "seconds": 411.096,
       "cover": "covers/20261208-145737-ground-scans-correct-drone-lidar.jpg",
       "zotero_key": "6GTHB6PY"
+    },
+    {
+      "id": "20261208-150034-pattern-formation-from-chemical-noise",
+      "title": "Pattern Formation From Chemical Noise",
+      "feed_title": "Turing 1990 Pattern Formation From Reacting and Diffusing Chemicals. Bltn Mathcal Biology",
+      "blurb": "Turing's theoretical paper on embryos and growing tissue shows how reacting chemicals that spread at different speeds can amplify random fluctuations into regular patterns. Links to forests are the narrator's speculation.",
+      "citation": {
+        "title": "The chemical basis of morphogenesis",
+        "first_author": "Turing",
+        "journal": "Bulletin of Mathematical Biology",
+        "year": 1990,
+        "doi": "https://doi.org/10.1007/BF02459572"
+      },
+      "tag": "Theoretical Biology",
+      "voice": "bf_lily",
+      "pubdate": "2026-12-08T15:00:34+00:00",
+      "mp3": "episodes/20261208-150034-pattern-formation-from-chemical-noise.mp3",
+      "bytes": 2105948,
+      "seconds": 350.952,
+      "cover": "covers/20261208-150034-pattern-formation-from-chemical-noise.jpg",
+      "zotero_key": "QKIVQ7SF"
     }
   ],
   "queue": [
@@ -610,7 +631,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "bf_lily",
     "af_aoede",
     "bf_emma",
     "am_echo",
