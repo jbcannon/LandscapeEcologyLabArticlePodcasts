@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_sarah",
+  "last_voice": "bm_george",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -504,6 +504,27 @@
       "seconds": 412.344,
       "cover": "covers/20261208-144612-why-wind-topples-forests.jpg",
       "zotero_key": "JA8UAKP2"
+    },
+    {
+      "id": "20261208-144901-how-turing-patterns-form-in-nature",
+      "title": "How Turing Patterns Form in Nature",
+      "feed_title": "Ball How Turing Patterns Form, From Embryos to Sand Ripples",
+      "blurb": "Ball's review traces Turing's 1952 reaction-diffusion idea from embryos and animal skins to sand ripples and ant colonies. Nature does use it, as one patterning route among others, but a look-alike pattern does not prove Turing's process made it.",
+      "citation": {
+        "title": "Forging patterns and making waves from biology to geology: a commentary on Turing (1952) ‘The chemical basis of morphogenesis’",
+        "first_author": "Ball",
+        "journal": "",
+        "year": "",
+        "doi": "https://doi.org/10.1098/rstb.2014.0218"
+      },
+      "tag": "Pattern Formation",
+      "voice": "bm_george",
+      "pubdate": "2026-12-08T14:49:01+00:00",
+      "mp3": "episodes/20261208-144901-how-turing-patterns-form-in-nature.mp3",
+      "bytes": 2407340,
+      "seconds": 401.184,
+      "cover": "covers/20261208-144901-how-turing-patterns-form-in-nature.jpg",
+      "zotero_key": "QI46A3YY"
     }
   ],
   "queue": [
@@ -526,7 +547,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "bm_george",
     "af_heart",
     "am_michael",
     "am_adam",
