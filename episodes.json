@@ -1,5 +1,5 @@
 {
-  "last_voice": "bm_george",
+  "last_voice": "af_heart",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -525,6 +525,27 @@
       "seconds": 401.184,
       "cover": "covers/20261208-144901-how-turing-patterns-form-in-nature.jpg",
       "zotero_key": "QI46A3YY"
+    },
+    {
+      "id": "20261208-145126-wind-loads-on-scanned-trees",
+      "title": "Wind Loads on Scanned Trees",
+      "feed_title": "Jackson et al. 2019 Simulating Wind Loads on Laser-Scanned Broadleaf Trees. Agric. For. Meteorol.",
+      "blurb": "Laser-scan-based finite element models of broadleaf trees in Wytham Woods, England, predicted trunk strain well (R squared about 0.8), but breaking wind speed and natural sway frequency only moderately (about 0.4).",
+      "citation": {
+        "title": "Finite element analysis of trees in the wind based on terrestrial laser scanning data",
+        "first_author": "Jackson et al.",
+        "journal": "Agricultural and Forest Meteorology",
+        "year": 2019,
+        "doi": "https://doi.org/10.1016/j.agrformet.2018.11.014"
+      },
+      "tag": "Remote Sensing",
+      "voice": "af_heart",
+      "pubdate": "2026-12-08T14:51:26+00:00",
+      "mp3": "episodes/20261208-145126-wind-loads-on-scanned-trees.mp3",
+      "bytes": 2466380,
+      "seconds": 411.024,
+      "cover": "covers/20261208-145126-wind-loads-on-scanned-trees.jpg",
+      "zotero_key": "YZWRKY9M"
     }
   ],
   "queue": [
@@ -547,7 +568,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_heart",
     "am_michael",
     "am_adam",
     "bf_lily",
