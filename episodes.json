@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_aoede",
+  "last_voice": "bf_emma",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -630,6 +630,27 @@
       "seconds": 399.288,
       "cover": "covers/20261208-153442-mapping-canopy-height-nationwide.jpg",
       "zotero_key": "XSGC9YS5"
+    },
+    {
+      "id": "20261208-153713-mapping-pine-savannas-from-space",
+      "title": "Mapping Pine Savannas From Space",
+      "feed_title": "Rogers et al. 2024 Mapping Pine Savanna Plant Communities From Space. J. Geophys. Res. Biogeosci.",
+      "blurb": "PRISMA satellite hyperspectral imagery classified plant communities across four Georgia and Florida landscapes. Models using the spectral mixture residual beat surface reflectance models by about five points of balanced accuracy on average, a modest but consistent gain.",
+      "citation": {
+        "title": "Classifying Plant Communities in the North American Coastal Plain With PRISMA Spaceborne Hyperspectral Imagery and the Spectral Mixture Residual",
+        "first_author": "Rogers et al.",
+        "journal": "Journal of Geophysical Research: Biogeosciences",
+        "year": 2024,
+        "doi": "https://doi.org/10.1029/2024JG008217"
+      },
+      "tag": "Remote Sensing",
+      "voice": "bf_emma",
+      "pubdate": "2026-12-08T15:37:13+00:00",
+      "mp3": "episodes/20261208-153713-mapping-pine-savannas-from-space.mp3",
+      "bytes": 2439020,
+      "seconds": 406.464,
+      "cover": "covers/20261208-153713-mapping-pine-savannas-from-space.jpg",
+      "zotero_key": "TUWGGRFC"
     }
   ],
   "queue": [
@@ -652,7 +673,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "bf_emma",
     "am_echo",
     "af_sky",
     "bm_fable",
