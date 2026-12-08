@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_alloy",
+  "last_voice": "am_fenrir",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -462,6 +462,27 @@
       "seconds": 375.336,
       "cover": "covers/20261208-144011-a-remnant-shortleaf-pine-community.jpg",
       "zotero_key": "86IJ7LC3"
+    },
+    {
+      "id": "20261208-144330-typhoon-risk-from-street-trees",
+      "title": "Typhoon Risk from Street Trees",
+      "feed_title": "Tsai & Lin 2026 Typhoon Risk from Street Trees to Roads and Power Lines. Smart Cities",
+      "blurb": "Simulated typhoon street-tree failure in Luodong, Taiwan, without a tree inventory. Imagery-based rankings held up in sensitivity tests, especially for roads; worst fall directions differed for roads and power. Rankings await real-storm validation.",
+      "citation": {
+        "title": "Screening-Grade Assessment of Typhoon-Induced Street-Tree Failure and Its Cascading Impact on Road and Power Networks in a Township Without a Tree Inventory",
+        "first_author": "Tsai & Lin",
+        "journal": "Smart Cities",
+        "year": 2026,
+        "doi": "https://doi.org/10.3390/smartcities9120211"
+      },
+      "tag": "Disturbance Ecology",
+      "voice": "am_fenrir",
+      "pubdate": "2026-12-08T14:43:30+00:00",
+      "mp3": "episodes/20261208-144330-typhoon-risk-from-street-trees.mp3",
+      "bytes": 2440460,
+      "seconds": 406.704,
+      "cover": "covers/20261208-144330-typhoon-risk-from-street-trees.jpg",
+      "zotero_key": "M7K8HIJU"
     }
   ],
   "queue": [
@@ -484,7 +505,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "am_fenrir",
     "af_sarah",
     "bm_george",
     "af_heart",
