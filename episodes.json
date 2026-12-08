@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_aoede",
+  "last_voice": "am_liam",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -420,6 +420,27 @@
       "seconds": 453.12,
       "cover": "covers/20261204-183755-why-reviewers-say-no.jpg",
       "zotero_key": "8DBV6BKX"
+    },
+    {
+      "id": "20261208-143708-sustaining-shortleaf-pine",
+      "title": "Sustaining Shortleaf Pine",
+      "feed_title": "Knapp et al. 2026 Sustaining Shortleaf Pine Across Its Range. J. For.",
+      "blurb": "A review of shortleaf pine management, drawing on literature, inventory plots, and expert scoring across regions. Regeneration is a shared challenge, but solutions, including fire timing, depend heavily on region.",
+      "citation": {
+        "title": "Shortleaf Pine (Pinus echinata): Management Challenges, Knowledge Gaps, and Opportunities for an Unsung Species",
+        "first_author": "Knapp et al.",
+        "journal": "Journal of Forestry",
+        "year": 2026,
+        "doi": "https://doi.org/10.1007/s44392-026-00084-x"
+      },
+      "tag": "Fire Ecology",
+      "voice": "am_liam",
+      "pubdate": "2026-12-08T14:37:08+00:00",
+      "mp3": "episodes/20261208-143708-sustaining-shortleaf-pine.mp3",
+      "bytes": 2239724,
+      "seconds": 373.248,
+      "cover": "covers/20261208-143708-sustaining-shortleaf-pine.jpg",
+      "zotero_key": "YXKSFCCK"
     }
   ],
   "queue": [
@@ -441,5 +462,24 @@
     "en-AU-NatashaNeural",
     "en-GB-SoniaNeural"
   ],
-  "bag": []
+  "bag": [
+    "af_alloy",
+    "am_fenrir",
+    "af_sarah",
+    "bm_george",
+    "af_heart",
+    "am_michael",
+    "am_adam",
+    "bf_lily",
+    "af_aoede",
+    "bf_emma",
+    "am_echo",
+    "af_sky",
+    "bm_fable",
+    "af_river",
+    "af_nova",
+    "af_bella",
+    "bm_lewis",
+    "am_puck"
+  ]
 }
