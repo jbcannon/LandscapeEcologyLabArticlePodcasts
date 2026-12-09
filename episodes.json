@@ -1,5 +1,5 @@
 {
-  "last_voice": "bf_emma",
+  "last_voice": "am_echo",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -651,6 +651,27 @@
       "seconds": 406.464,
       "cover": "covers/20261208-153713-mapping-pine-savannas-from-space.jpg",
       "zotero_key": "TUWGGRFC"
+    },
+    {
+      "id": "20261209-135004-fire-lifts-pine-crowns",
+      "title": "Fire Lifts Pine Crowns",
+      "feed_title": "Shearman et al. 2026 Fire Lifts the Crowns of Surviving Southern Pines. For. Sci.",
+      "blurb": "Follows six prescribed fires in Florida and Alabama to see how scorch changes the crowns of surviving large longleaf, shortleaf, and loblolly pines. Higher scorch height lifted crowns most, especially in low-crowned trees, though individual-tree models were weak.",
+      "citation": {
+        "title": "Fire Induced Crown Lift in Southern Pines",
+        "first_author": "Shearman et al.",
+        "journal": "Forest Science",
+        "year": 2026,
+        "doi": "https://doi.org/10.1007/s44391-026-00086-4"
+      },
+      "tag": "Fire Ecology",
+      "voice": "am_echo",
+      "pubdate": "2026-12-09T13:50:04+00:00",
+      "mp3": "episodes/20261209-135004-fire-lifts-pine-crowns.mp3",
+      "bytes": 2079884,
+      "seconds": 346.608,
+      "cover": "covers/20261209-135004-fire-lifts-pine-crowns.jpg",
+      "zotero_key": "346JCSZG"
     }
   ],
   "queue": [
@@ -673,7 +694,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "am_echo",
     "af_sky",
     "bm_fable",
     "af_river",
