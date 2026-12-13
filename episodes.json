@@ -1,5 +1,5 @@
 {
-  "last_voice": "bm_fable",
+  "last_voice": "af_river",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -714,6 +714,27 @@
       "seconds": 340.464,
       "cover": "covers/20261213-224015-young-longleaf-pine-growth.jpg",
       "zotero_key": "34DA6YIZ"
+    },
+    {
+      "id": "20261213-224247-southeast-burn-weather-windows",
+      "title": "Southeast Burn Weather Windows",
+      "feed_title": "Chiodi et al. 2018 Southeast Prescribed Burn Weather Windows and El Niño. Int J Wildland Fire",
+      "blurb": "Maps when daytime weather suits prescribed burning across southeastern US forests and grasslands over about three decades. Over much of the region, windows shrink sharply in summer, and certain El Niño events partly explain year-to-year swings.",
+      "citation": {
+        "title": "An analysis of Southeastern US prescribed burn weather windows: seasonal variability and El Niño associations",
+        "first_author": "Chiodi et al.",
+        "journal": "International Journal of Wildland Fire",
+        "year": 2018,
+        "doi": "https://doi.org/10.1071/WF17132"
+      },
+      "tag": "Fire Ecology",
+      "voice": "af_river",
+      "pubdate": "2026-12-13T22:42:47+00:00",
+      "mp3": "episodes/20261213-224247-southeast-burn-weather-windows.mp3",
+      "bytes": 2119196,
+      "seconds": 353.16,
+      "cover": "covers/20261213-224247-southeast-burn-weather-windows.jpg",
+      "zotero_key": "N5I74FMH"
     }
   ],
   "queue": [
@@ -736,7 +757,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_river",
     "af_nova",
     "af_bella",
     "bm_lewis",
