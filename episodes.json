@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_sky",
+  "last_voice": "bm_fable",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -693,6 +693,27 @@
       "seconds": 406.536,
       "cover": "covers/20261213-223557-sweetgum-takes-over-southern-uplands.jpg",
       "zotero_key": "VRMNB2ZP"
+    },
+    {
+      "id": "20261213-224015-young-longleaf-pine-growth",
+      "title": "Young Longleaf Pine Growth",
+      "feed_title": "Mattoon 1922 Young Longleaf Pine Growth and Recovery of Cut Over Land",
+      "blurb": "A 1922 bulletin on young second-growth longleaf pine from Virginia to Texas. Mattoon found cut over land could regrow quickly if seed trees remained and fire, hogs, and harsh turpentining were controlled.",
+      "citation": {
+        "title": "Longleaf pine",
+        "first_author": "Mattoon",
+        "journal": "",
+        "year": 1922,
+        "doi": "https://doi.org/10.5962/bhl.title.109235"
+      },
+      "tag": "Longleaf Restoration",
+      "voice": "bm_fable",
+      "pubdate": "2026-12-13T22:40:15+00:00",
+      "mp3": "episodes/20261213-224015-young-longleaf-pine-growth.mp3",
+      "bytes": 2043020,
+      "seconds": 340.464,
+      "cover": "covers/20261213-224015-young-longleaf-pine-growth.jpg",
+      "zotero_key": "34DA6YIZ"
     }
   ],
   "queue": [
@@ -715,7 +736,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "bm_fable",
     "af_river",
     "af_nova",
     "af_bella",
