@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_nova",
+  "last_voice": "af_bella",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -756,6 +756,27 @@
       "seconds": 359.784,
       "cover": "covers/20261213-224522-north-america-s-2025-fire-year.jpg",
       "zotero_key": "4EHPWCK9"
+    },
+    {
+      "id": "20261213-224800-when-prescribed-fire-pays-off",
+      "title": "When Prescribed Fire Pays Off",
+      "feed_title": "Ross et al. 2025 When Prescribed Fire Pays Off Against Southeastern Wildfire. Sustainability",
+      "blurb": "Across 16 wildfires on National Wildlife Refuges in Florida and Georgia, prescribed burning usually lowered burn severity, but the benefit faded with time since fire, and drought increased severity.",
+      "citation": {
+        "title": "Wildfire Severity Reduction Through Prescribed Burning in the Southeastern United States",
+        "first_author": "Ross et al.",
+        "journal": "Sustainability",
+        "year": 2025,
+        "doi": "https://doi.org/10.3390/su17136230"
+      },
+      "tag": "Fire Ecology",
+      "voice": "af_bella",
+      "pubdate": "2026-12-13T22:48:00+00:00",
+      "mp3": "episodes/20261213-224800-when-prescribed-fire-pays-off.mp3",
+      "bytes": 2696204,
+      "seconds": 449.328,
+      "cover": "covers/20261213-224800-when-prescribed-fire-pays-off.jpg",
+      "zotero_key": "LILWXUZ4"
     }
   ],
   "queue": [
@@ -778,7 +799,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_bella",
     "bm_lewis",
     "am_puck"
   ]
