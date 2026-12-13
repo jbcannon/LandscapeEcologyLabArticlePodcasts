@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_puck",
+  "last_voice": "am_michael",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -819,6 +819,27 @@
       "seconds": 351.312,
       "cover": "covers/20261213-225412-turkey-oak-and-longleaf-regeneration.jpg",
       "zotero_key": "3TMD5WKG"
+    },
+    {
+      "id": "20261213-225651-modeling-forest-wind-damage",
+      "title": "Modeling Forest Wind Damage",
+      "feed_title": "Hart et al. 2019 Machine Learning Models of Forest Wind Damage. Agric. For. Meteorol.",
+      "blurb": "Compares logistic regression, neural networks, and random forests for predicting storm damage to maritime pine in southwest France. Random forests performed best, and stand and site conditions mattered far more than individual tree traits.",
+      "citation": {
+        "title": "Use of machine learning techniques to model wind damage to forests",
+        "first_author": "Hart et al.",
+        "journal": "Agricultural and Forest Meteorology",
+        "year": 2019,
+        "doi": "https://doi.org/10.1016/j.agrformet.2018.10.022"
+      },
+      "tag": "Disturbance Ecology",
+      "voice": "am_michael",
+      "pubdate": "2026-12-13T22:56:51+00:00",
+      "mp3": "episodes/20261213-225651-modeling-forest-wind-damage.mp3",
+      "bytes": 2884700,
+      "seconds": 480.744,
+      "cover": "covers/20261213-225651-modeling-forest-wind-damage.jpg",
+      "zotero_key": "RP29TZEP"
     }
   ],
   "queue": [
@@ -840,5 +861,23 @@
     "en-AU-NatashaNeural",
     "en-GB-SoniaNeural"
   ],
-  "bag": []
+  "bag": [
+    "am_puck",
+    "af_sarah",
+    "af_bella",
+    "af_sky",
+    "bf_lily",
+    "am_liam",
+    "am_echo",
+    "bm_fable",
+    "af_aoede",
+    "bm_lewis",
+    "bf_emma",
+    "am_fenrir",
+    "af_heart",
+    "af_alloy",
+    "af_river",
+    "bm_george",
+    "af_nova"
+  ]
 }
