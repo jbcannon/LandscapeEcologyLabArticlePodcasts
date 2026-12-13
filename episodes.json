@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_river",
+  "last_voice": "af_nova",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -735,6 +735,27 @@
       "seconds": 353.16,
       "cover": "covers/20261213-224247-southeast-burn-weather-windows.jpg",
       "zotero_key": "N5I74FMH"
+    },
+    {
+      "id": "20261213-224522-north-america-s-2025-fire-year",
+      "title": "North America's 2025 Fire Year",
+      "feed_title": "Kolden et al. 2026 North America's 2025–26 Wildfire Year. Journal of Pyrogeography",
+      "blurb": "A review of the 2025–26 fire year across North America, mainly Canada, the United States and Mexico. Burned area was slightly above the recent average, yet carbon emissions were nearly double normal.",
+      "citation": {
+        "title": "State of Wildfires in North America 2025-26",
+        "first_author": "Kolden et al.",
+        "journal": "Journal of Pyrogeography",
+        "year": 2026,
+        "doi": "https://doi.org/10.1016/j.pyro.2026.100033"
+      },
+      "tag": "Fire Ecology",
+      "voice": "af_nova",
+      "pubdate": "2026-12-13T22:45:22+00:00",
+      "mp3": "episodes/20261213-224522-north-america-s-2025-fire-year.mp3",
+      "bytes": 2158940,
+      "seconds": 359.784,
+      "cover": "covers/20261213-224522-north-america-s-2025-fire-year.jpg",
+      "zotero_key": "4EHPWCK9"
     }
   ],
   "queue": [
@@ -757,7 +778,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_nova",
     "af_bella",
     "bm_lewis",
     "am_puck"
