@@ -1,5 +1,5 @@
 {
-  "last_voice": "bm_lewis",
+  "last_voice": "am_puck",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -798,6 +798,27 @@
       "seconds": 454.344,
       "cover": "covers/20261213-225108-woody-cover-and-eastern-wildfires.jpg",
       "zotero_key": "32YQI9HN"
+    },
+    {
+      "id": "20261213-225412-turkey-oak-and-longleaf-regeneration",
+      "title": "Turkey Oak and Longleaf Regeneration",
+      "feed_title": "Johnson et al. 2021 Turkey Oak and Longleaf Regeneration in Sandhills. Forest Ecology and Management",
+      "blurb": "A stem-mapped north Florida longleaf sandhill plot shows pine and turkey oak saplings clustered near mature turkey oaks and scarce near mature longleaf. Understory woody diversity was higher where big pines were few and oaks common.",
+      "citation": {
+        "title": "Canopy tree density and species influence tree regeneration patterns and woody species diversity in a longleaf pine forest",
+        "first_author": "Johnson et al.",
+        "journal": "Forest Ecology and Management",
+        "year": 2021,
+        "doi": "https://doi.org/10.1016/j.foreco.2021.119082"
+      },
+      "tag": "Longleaf Restoration",
+      "voice": "am_puck",
+      "pubdate": "2026-12-13T22:54:12+00:00",
+      "mp3": "episodes/20261213-225412-turkey-oak-and-longleaf-regeneration.mp3",
+      "bytes": 2108108,
+      "seconds": 351.312,
+      "cover": "covers/20261213-225412-turkey-oak-and-longleaf-regeneration.jpg",
+      "zotero_key": "3TMD5WKG"
     }
   ],
   "queue": [
@@ -819,7 +840,5 @@
     "en-AU-NatashaNeural",
     "en-GB-SoniaNeural"
   ],
-  "bag": [
-    "am_puck"
-  ]
+  "bag": []
 }
