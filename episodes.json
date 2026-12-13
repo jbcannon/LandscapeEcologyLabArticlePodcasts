@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_echo",
+  "last_voice": "af_sky",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -672,6 +672,27 @@
       "seconds": 346.608,
       "cover": "covers/20261209-135004-fire-lifts-pine-crowns.jpg",
       "zotero_key": "346JCSZG"
+    },
+    {
+      "id": "20261213-223557-sweetgum-takes-over-southern-uplands",
+      "title": "Sweetgum Takes Over Southern Uplands",
+      "feed_title": "Willis et al. Sweetgum Takes Over Southeastern Upland Forests. Restoration Ecology",
+      "blurb": "A review, with Forest Inventory and Analysis data, of sweetgum's rise in southeastern upland pine and oak forests. Vigorous resprouting, fast growth and staying power make it very hard to control with fire or cutting alone.",
+      "citation": {
+        "title": "Sweetgum: rise of the super competitor in southeastern U.S. upland forests",
+        "first_author": "Willis et al.",
+        "journal": "Restoration Ecology",
+        "year": "",
+        "doi": "https://doi.org/10.1111/rec.70617"
+      },
+      "tag": "Forest Restoration",
+      "voice": "af_sky",
+      "pubdate": "2026-12-13T22:35:57+00:00",
+      "mp3": "episodes/20261213-223557-sweetgum-takes-over-southern-uplands.mp3",
+      "bytes": 2439452,
+      "seconds": 406.536,
+      "cover": "covers/20261213-223557-sweetgum-takes-over-southern-uplands.jpg",
+      "zotero_key": "VRMNB2ZP"
     }
   ],
   "queue": [
@@ -694,7 +715,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_sky",
     "bm_fable",
     "af_river",
     "af_nova",
