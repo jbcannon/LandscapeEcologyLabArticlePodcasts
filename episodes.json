@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_bella",
+  "last_voice": "bm_lewis",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -777,6 +777,27 @@
       "seconds": 449.328,
       "cover": "covers/20261213-224800-when-prescribed-fire-pays-off.jpg",
       "zotero_key": "LILWXUZ4"
+    },
+    {
+      "id": "20261213-225108-woody-cover-and-eastern-wildfires",
+      "title": "Woody Cover and Eastern Wildfires",
+      "feed_title": "Ivey et al. 2024 Woody Cover and Large Wildfire Risk in the Eastern US. Geophysical Research Letters",
+      "blurb": "Woody cover rose across the Eastern Temperate Forests over three decades. In most central and southern ecoregions, more woody cover went with higher odds of wildfires larger than about five hundred acres.",
+      "citation": {
+        "title": "Woody Cover Fuels Large Wildfire Risk in the Eastern US",
+        "first_author": "Ivey et al.",
+        "journal": "Geophysical Research Letters",
+        "year": 2024,
+        "doi": "https://doi.org/10.1029/2024GL110586"
+      },
+      "tag": "Fire Ecology",
+      "voice": "bm_lewis",
+      "pubdate": "2026-12-13T22:51:08+00:00",
+      "mp3": "episodes/20261213-225108-woody-cover-and-eastern-wildfires.mp3",
+      "bytes": 2726300,
+      "seconds": 454.344,
+      "cover": "covers/20261213-225108-woody-cover-and-eastern-wildfires.jpg",
+      "zotero_key": "32YQI9HN"
     }
   ],
   "queue": [
@@ -799,7 +820,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "bm_lewis",
     "am_puck"
   ]
 }
