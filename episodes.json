@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_michael",
+  "last_voice": "am_puck",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -840,6 +840,27 @@
       "seconds": 480.744,
       "cover": "covers/20261213-225651-modeling-forest-wind-damage.jpg",
       "zotero_key": "RP29TZEP"
+    },
+    {
+      "id": "20261213-230013-lidar-for-ponderosa-canopy-fuels",
+      "title": "Lidar for Ponderosa Canopy Fuels",
+      "feed_title": "Chamberlain et al. 2021 Mapping Ponderosa Pine Canopy Fuels with Airborne Lidar. Forest Ecology and Management",
+      "blurb": "Tests tree-by-tree airborne lidar estimates of canopy base height and bulk density in ponderosa pine forests near Flagstaff, Arizona. The method worked reasonably well, though bulk density needed a correction for missed trees.",
+      "citation": {
+        "title": "Airborne lidar provides reliable estimates of canopy base height and canopy bulk density in southwestern ponderosa pine forests",
+        "first_author": "Chamberlain et al.",
+        "journal": "Forest Ecology and Management",
+        "year": 2021,
+        "doi": "https://doi.org/10.1016/j.foreco.2020.118695"
+      },
+      "tag": "Remote Sensing",
+      "voice": "am_puck",
+      "pubdate": "2026-12-13T23:00:13+00:00",
+      "mp3": "episodes/20261213-230013-lidar-for-ponderosa-canopy-fuels.mp3",
+      "bytes": 2373932,
+      "seconds": 395.616,
+      "cover": "covers/20261213-230013-lidar-for-ponderosa-canopy-fuels.jpg",
+      "zotero_key": "7543T5ER"
     }
   ],
   "queue": [
@@ -862,7 +883,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "am_puck",
     "af_sarah",
     "af_bella",
     "af_sky",
