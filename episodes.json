@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_puck",
+  "last_voice": "af_sarah",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -861,6 +861,27 @@
       "seconds": 395.616,
       "cover": "covers/20261213-230013-lidar-for-ponderosa-canopy-fuels.jpg",
       "zotero_key": "7543T5ER"
+    },
+    {
+      "id": "20261214-114609-small-gaps-bigger-longleaf-seedlings",
+      "title": "Small Gaps, Bigger Longleaf Seedlings",
+      "feed_title": "McGuire et al. 2001 Small Canopy Gaps, Longleaf Seedlings, and Ground Layer Response. Can. J. For. Res.",
+      "blurb": "In southwestern Georgia longleaf savanna, planted seedlings' shoots weighed about four times as much in cut gaps as under uncut canopy. Even the smallest gaps sufficed, mainly through added light; ground layer gains favored larger gaps.",
+      "citation": {
+        "title": "Gaps in a gappy forest: plant resources, longleaf pine regeneration, and understory response to tree removal in longleaf pine savannas",
+        "first_author": "McGuire et al.",
+        "journal": "Canadian Journal of Forest Research",
+        "year": 2001,
+        "doi": "https://doi.org/10.1139/cjfr-31-5-765"
+      },
+      "tag": "Longleaf Restoration",
+      "voice": "af_sarah",
+      "pubdate": "2026-12-14T11:46:09+00:00",
+      "mp3": "episodes/20261214-114609-small-gaps-bigger-longleaf-seedlings.mp3",
+      "bytes": 2387900,
+      "seconds": 397.944,
+      "cover": "covers/20261214-114609-small-gaps-bigger-longleaf-seedlings.jpg",
+      "zotero_key": "A7X8DS3P"
     }
   ],
   "queue": [
@@ -883,7 +904,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_sarah",
     "af_bella",
     "af_sky",
     "bf_lily",
