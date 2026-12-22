@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_sarah",
+  "last_voice": "af_bella",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -882,6 +882,27 @@
       "seconds": 397.944,
       "cover": "covers/20261214-114609-small-gaps-bigger-longleaf-seedlings.jpg",
       "zotero_key": "A7X8DS3P"
+    },
+    {
+      "id": "20261222-172111-deep-learning-maps-vegetation",
+      "title": "Deep Learning Maps Vegetation",
+      "feed_title": "Kattenborn et al. 2021 Deep Learning for Vegetation Remote Sensing. ISPRS J. Photogramm. Remote Sens.",
+      "blurb": "A review of 101 studies of crops, forests, wetlands, and drylands finds convolutional neural networks often outperform older machine learning methods, frequently using plain color imagery, with reference data labels the main bottleneck.",
+      "citation": {
+        "title": "Review on Convolutional Neural Networks (CNN) in vegetation remote sensing",
+        "first_author": "Kattenborn et al.",
+        "journal": "ISPRS Journal of Photogrammetry and Remote Sensing",
+        "year": 2021,
+        "doi": "https://doi.org/10.1016/j.isprsjprs.2020.12.010"
+      },
+      "tag": "Remote Sensing",
+      "voice": "af_bella",
+      "pubdate": "2026-12-22T17:21:11+00:00",
+      "mp3": "episodes/20261222-172111-deep-learning-maps-vegetation.mp3",
+      "bytes": 2776556,
+      "seconds": 462.72,
+      "cover": "covers/20261222-172111-deep-learning-maps-vegetation.jpg",
+      "zotero_key": "BA5EPAIY"
     }
   ],
   "queue": [
@@ -904,7 +925,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_bella",
     "af_sky",
     "bf_lily",
     "am_liam",
