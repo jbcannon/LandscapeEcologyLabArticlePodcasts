@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_liam",
+  "last_voice": "am_echo",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -966,6 +966,27 @@
       "seconds": 389.4,
       "cover": "covers/20261229-200757-training-tree-markers-with-marteloscopes.jpg",
       "zotero_key": "ADC69Y7K"
+    },
+    {
+      "id": "20261229-200920-global-tree-cover-gains",
+      "title": "Global Tree Cover Gains",
+      "feed_title": "Song et al. 2018 Global Tree Cover and Land Change From Satellites. Nature",
+      "blurb": "A satellite record of global land change from 1982 to 2016 finds tree cover grew about seven percent, with tropical losses more than offset by gains farther from the equator, and bare ground declined.",
+      "citation": {
+        "title": "Global land change from 1982 to 2016",
+        "first_author": "Song et al.",
+        "journal": "Nature",
+        "year": 2018,
+        "doi": "https://doi.org/10.1038/s41586-018-0411-9"
+      },
+      "tag": "Remote Sensing",
+      "voice": "am_echo",
+      "pubdate": "2026-12-29T20:09:20+00:00",
+      "mp3": "episodes/20261229-200920-global-tree-cover-gains.mp3",
+      "bytes": 2421884,
+      "seconds": 403.608,
+      "cover": "covers/20261229-200920-global-tree-cover-gains.jpg",
+      "zotero_key": "LT2E3NUR"
     }
   ],
   "queue": [
@@ -988,7 +1009,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "am_echo",
     "bm_fable",
     "af_aoede",
     "bm_lewis",
