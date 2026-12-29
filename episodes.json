@@ -1,5 +1,5 @@
 {
-  "last_voice": "am_echo",
+  "last_voice": "bm_fable",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -987,6 +987,27 @@
       "seconds": 403.608,
       "cover": "covers/20261229-200920-global-tree-cover-gains.jpg",
       "zotero_key": "LT2E3NUR"
+    },
+    {
+      "id": "20261229-201043-lost-open-forests",
+      "title": "Lost Open Forests",
+      "feed_title": "Hanberry et al. 2020 Lost Open Forests of the Eastern United States. Forest Ecology and Management",
+      "blurb": "This research synthesis finds that frequent surface fire kept once-widespread open oak and pine savannas and woodlands of eastern North America stable and biodiverse, and that young regrowing forest only partially substitutes for them.",
+      "citation": {
+        "title": "Open forest ecosystems: An excluded state",
+        "first_author": "Hanberry et al.",
+        "journal": "Forest Ecology and Management",
+        "year": 2020,
+        "doi": "https://doi.org/10.1016/j.foreco.2020.118256"
+      },
+      "tag": "Fire Ecology",
+      "voice": "bm_fable",
+      "pubdate": "2026-12-29T20:10:43+00:00",
+      "mp3": "episodes/20261229-201043-lost-open-forests.mp3",
+      "bytes": 2261900,
+      "seconds": 376.944,
+      "cover": "covers/20261229-201043-lost-open-forests.jpg",
+      "zotero_key": "DTRDGPZJ"
     }
   ],
   "queue": [
@@ -1009,7 +1030,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "bm_fable",
     "af_aoede",
     "bm_lewis",
     "bf_emma",
