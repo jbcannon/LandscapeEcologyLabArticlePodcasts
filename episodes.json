@@ -1,5 +1,5 @@
 {
-  "last_voice": "bf_lily",
+  "last_voice": "am_liam",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -945,6 +945,27 @@
       "seconds": 407.256,
       "cover": "covers/20261229-200634-mapping-forest-canopy-gaps.jpg",
       "zotero_key": "54RJZYBZ"
+    },
+    {
+      "id": "20261229-200757-training-tree-markers-with-marteloscopes",
+      "title": "Training Tree Markers with Marteloscopes",
+      "feed_title": "Soucy et al. 2016 Training Tree Markers with Marteloscopes. The Forestry Chronicle",
+      "blurb": "A 2016 paper on marteloscopes, mapped plots where people practice selecting trees to cut and get software feedback. Soucy et al. define them and argue, from examples and experience, that they expose marking disagreement and can improve training.",
+      "citation": {
+        "title": "Increasing the effectiveness of knowledge transfer activities and training of the forestry workforce with marteloscopes",
+        "first_author": "Soucy et al.",
+        "journal": "The Forestry Chronicle",
+        "year": 2016,
+        "doi": "https://doi.org/10.5558/tfc2016-076"
+      },
+      "tag": "Forestry Training",
+      "voice": "am_liam",
+      "pubdate": "2026-12-29T20:07:57+00:00",
+      "mp3": "episodes/20261229-200757-training-tree-markers-with-marteloscopes.mp3",
+      "bytes": 2336636,
+      "seconds": 389.4,
+      "cover": "covers/20261229-200757-training-tree-markers-with-marteloscopes.jpg",
+      "zotero_key": "ADC69Y7K"
     }
   ],
   "queue": [
@@ -967,7 +988,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "am_liam",
     "am_echo",
     "bm_fable",
     "af_aoede",
