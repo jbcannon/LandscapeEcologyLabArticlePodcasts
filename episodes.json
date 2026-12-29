@@ -1,5 +1,5 @@
 {
-  "last_voice": "bm_fable",
+  "last_voice": "af_aoede",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -1008,6 +1008,27 @@
       "seconds": 376.944,
       "cover": "covers/20261229-201043-lost-open-forests.jpg",
       "zotero_key": "DTRDGPZJ"
+    },
+    {
+      "id": "20261229-210444-paint-free-tree-designation",
+      "title": "Paint-Free Tree Designation",
+      "feed_title": "Foppert et al. 2025 Paint-Free Tree Designation in Ponderosa Pine Restoration. J. For.",
+      "blurb": "An experiment in northern Arizona ponderosa pine compared paint marking, operator choice, and digital maps. Paint-free methods cost far less, showed no significant difference in harvest rates, and met main stand targets about as well.",
+      "citation": {
+        "title": "Innovative Tree Designation Methods for a Complex Silvicultural Treatment: Costs, Efficiency and Outcomes",
+        "first_author": "Foppert et al.",
+        "journal": "Journal of Forestry",
+        "year": 2025,
+        "doi": "https://doi.org/10.1007/s44392-025-00051-y"
+      },
+      "tag": "Forest Restoration",
+      "voice": "af_aoede",
+      "pubdate": "2026-12-29T21:04:44+00:00",
+      "mp3": "episodes/20261229-210444-paint-free-tree-designation.mp3",
+      "bytes": 2524844,
+      "seconds": 420.768,
+      "cover": "covers/20261229-210444-paint-free-tree-designation.jpg",
+      "zotero_key": "BHI57V2D"
     }
   ],
   "queue": [
@@ -1030,7 +1051,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_aoede",
     "bm_lewis",
     "bf_emma",
     "am_fenrir",
