@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_bella",
+  "last_voice": "af_sky",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -903,6 +903,27 @@
       "seconds": 462.72,
       "cover": "covers/20261222-172111-deep-learning-maps-vegetation.jpg",
       "zotero_key": "BA5EPAIY"
+    },
+    {
+      "id": "20261229-200504-can-longleaf-pine-pay",
+      "title": "Can Longleaf Pine Pay?",
+      "feed_title": "Paudel & Dwivedi 2021 Can Longleaf Pine Pay? Southern Pine Economics. Front. For. Glob. Change",
+      "blurb": "Modeled planted loblolly, slash, and longleaf pine on south Georgia's Lower Coastal Plain, with and without amenity payments. Longleaf carried less price and cost risk and gained greatly from pine straw, but generally earned less.",
+      "citation": {
+        "title": "Economics of Southern Pines With and Without Payments for Environmental Amenities in the US South",
+        "first_author": "Paudel & Dwivedi",
+        "journal": "Frontiers in Forests and Global Change",
+        "year": 2021,
+        "doi": "https://doi.org/10.3389/ffgc.2021.610106"
+      },
+      "tag": "Restoration Economics",
+      "voice": "af_sky",
+      "pubdate": "2026-12-29T20:05:04+00:00",
+      "mp3": "episodes/20261229-200504-can-longleaf-pine-pay.mp3",
+      "bytes": 2476316,
+      "seconds": 412.68,
+      "cover": "covers/20261229-200504-can-longleaf-pine-pay.jpg",
+      "zotero_key": "ZI5MBUIZ"
     }
   ],
   "queue": [
@@ -925,7 +946,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "af_sky",
     "bf_lily",
     "am_liam",
     "am_echo",
