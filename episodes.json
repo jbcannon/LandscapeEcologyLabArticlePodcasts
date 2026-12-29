@@ -1,5 +1,5 @@
 {
-  "last_voice": "af_sky",
+  "last_voice": "bf_lily",
   "episodes": [
     {
       "id": "20261123-015244-informal-trade-behind-wiregrass-restoration",
@@ -924,6 +924,27 @@
       "seconds": 412.68,
       "cover": "covers/20261229-200504-can-longleaf-pine-pay.jpg",
       "zotero_key": "ZI5MBUIZ"
+    },
+    {
+      "id": "20261229-200634-mapping-forest-canopy-gaps",
+      "title": "Mapping Forest Canopy Gaps",
+      "feed_title": "Silva et al. 2019 Mapping Forest Canopy Gaps with ForestGapR. Methods Ecol. Evol.",
+      "blurb": "An episode on ForestGapR, an R package that analyzes gaps from canopy height models. Examples from four tropical rain forests showed clumped gaps, and gaps rose sharply by 2017 in both logged and intact Amazon blocks.",
+      "citation": {
+        "title": "ForestGapR: An r Package for forest gap analysis from canopy height models",
+        "first_author": "Silva et al.",
+        "journal": "Methods in Ecology and Evolution",
+        "year": 2019,
+        "doi": "https://doi.org/10.1111/2041-210X.13211"
+      },
+      "tag": "Remote Sensing",
+      "voice": "bf_lily",
+      "pubdate": "2026-12-29T20:06:34+00:00",
+      "mp3": "episodes/20261229-200634-mapping-forest-canopy-gaps.mp3",
+      "bytes": 2443772,
+      "seconds": 407.256,
+      "cover": "covers/20261229-200634-mapping-forest-canopy-gaps.jpg",
+      "zotero_key": "54RJZYBZ"
     }
   ],
   "queue": [
@@ -946,7 +967,6 @@
     "en-GB-SoniaNeural"
   ],
   "bag": [
-    "bf_lily",
     "am_liam",
     "am_echo",
     "bm_fable",
